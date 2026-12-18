@@ -44,8 +44,10 @@ sameAs: [
 Hi, I'm **Aswanth R (`NodeX-AR`)**. I build browser-native developer tools, audit source code for security vulnerabilities, and contribute to open-source Python ecosystems.
 
 > [!TIP]
-> **Identity Note:** `NodeX-AR` is my personal developer handle and you can search me on google for more latest information about me.  
-> [Click to search](https://www.google.com/search?q=aswanth+r "Search Aswanth R on Google")
+> **Identity Note:** `NodeX-AR` is my **personal developer handle** and you can **search me on google** for more latest information about me.  
+> [Click to search](https://www.google.com/search?q=aswanth+r "Search Aswanth R on Google")  
+> Or you can **be more creative** and **run this command** : 
+>```curl -sL a-r.is-a.dev/whoami ```
 
 ---
 
